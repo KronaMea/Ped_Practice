@@ -408,7 +408,6 @@
           <div class="small-label">Alex's original four-week plan</div>
           <p class="big-quote">“I will create ten translation samples, complete an online course and contact twenty potential clients within four weeks. I will do everything after my university classes and part-time job.”</p>
         </div>
-        <div class="instruction"><strong>Your task:</strong> work in your team. Identify at least three specific weaknesses in the plan. Predict at least two likely consequences if Alex follows it unchanged. Then negotiate a more realistic and measurable goal. Use at least two target expressions when explaining your decisions.</div>
         <div class="question-list">
           <div class="question"><label for="problem1">1. Which specific details make Alex's plan unrealistic?</label><textarea id="problem1" data-save="Goal makeover problem 1" placeholder="The plan is unrealistic because it requires Alex to ..."></textarea></div>
           <div class="question"><label for="problem2">2. What is Alex overestimating or failing to take into account?</label><textarea id="problem2" data-save="Goal makeover problem 2" placeholder="Alex may be overestimating ... / Alex has not considered ..."></textarea></div>
