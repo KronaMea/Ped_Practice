@@ -250,7 +250,7 @@
           <h3>How can someone turn an ambitious career goal into a realistic 90-day plan when time, money and experience are limited?</h3>
           <p>Work as a team of goal-setting consultants. You will investigate reliable online sources, identify useful strategies and apply them to a client case later in the WebQuest.</p>
         </div>
-        <p class="notice"><strong>Before you begin:</strong> your teacher will open the lesson with a short oral discussion. This website starts with the WebQuest briefing.</p>
+      
 
         <h3 style="margin-top:24px">Your WebQuest route</h3>
         <div class="mission-list">
